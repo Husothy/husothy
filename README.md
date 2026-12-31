@@ -74,6 +74,8 @@ node verify.mjs
 
 It loads all 31 images from Solana, compares them with this repo, checks the parents and the lock, and works out the name again. Add `--save` to keep the images you loaded.
 
+The full-size images are in [`images`](images), all prompts are in [`prompts`](prompts).
+
 <details>
 <summary>All 31 addresses</summary>
 
@@ -112,14 +114,6 @@ It loads all 31 images from Solana, compares them with this repo, checks the par
 | 31 | HUSOTHY | [`7UGD2GDTqdyQyiZaMHRGbE8EAyzP4cKxySw6h4zBe9uV`](https://solscan.io/token/7UGD2GDTqdyQyiZaMHRGbE8EAyzP4cKxySw6h4zBe9uV) |
 
 </details>
-
-## Good to know
-
-- The addresses above are image records with a supply of 0. **They are not a coin.**
-- The merging was done by AI, not by Solana. Solana stores the result.
-- Solana holds small versions of the images. The full size is in [`images`](images).
-- Not every meme is visible in the last image. Some only show up in earlier rounds.
-- Model: `openai/gpt-image-2.5-sunburst`, quality `max`, 1:1. All prompts are in [`prompts`](prompts).
 
 ## Credits
 
