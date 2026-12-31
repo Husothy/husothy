@@ -56,13 +56,11 @@
 
 <p align="center"><a href="images/husothy.png"><img src="images/husothy.png" alt="HUSOTHY" width="640"></a></p>
 
-## The name
+## Solana picked the name
 
-The name starts like one meme and ends like another:
+<p align="center"><a href="https://husothy.github.io/#name"><img src="assets/name.png" alt="The 16 transactions become bits. 1011 picks meme 11 for the start HUS, 0001 picks meme 1 for the end OTHY. Together: HUSOTHY" width="820"></a></p>
 
-**HUS**S HUSS HUSS + JIM**OTHY** = **HUSOTHY**
-
-The list of name parts was fixed first, and its [fingerprint was posted on Solana](https://solscan.io/tx/xZY4xeGrTFK9J1BeSWc3JyTUuRiViqNphzYRNZug4wz9hKLmVtHfsHyjDXis8bQ3ve9txW1cJxeXpydtM4ra87R) before the first image. Then the signatures of the 16 meme transactions picked the two parts. The list and the exact rule are in [`proof/names.json`](proof/names.json).
+The list of name parts was fixed first: [its fingerprint was on Solana](https://solscan.io/tx/xZY4xeGrTFK9J1BeSWc3JyTUuRiViqNphzYRNZug4wz9hKLmVtHfsHyjDXis8bQ3ve9txW1cJxeXpydtM4ra87R) before the first image. The list and the exact rule are in [`proof/names.json`](proof/names.json).
 
 ## Check it yourself
 
