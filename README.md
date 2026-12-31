@@ -58,7 +58,7 @@
 
 ## Solana picked the name
 
-<p align="center"><a href="https://husothy.github.io/#name"><img src="assets/name.png" alt="The 16 transactions become bits. 1011 picks meme 11 for the start HUS, 0001 picks meme 1 for the end OTHY. Together: HUSOTHY" width="820"></a></p>
+<p align="center"><a href="https://husothy.github.io/#name"><img src="assets/name.png" alt="16 transactions become bits. 1011 picks HUS, 0001 picks OTHY. Together: HUSOTHY" width="820"></a></p>
 
 The list of name parts was fixed first: [its fingerprint was on Solana](https://solscan.io/tx/xZY4xeGrTFK9J1BeSWc3JyTUuRiViqNphzYRNZug4wz9hKLmVtHfsHyjDXis8bQ3ve9txW1cJxeXpydtM4ra87R) before the first image. The list and the exact rule are in [`proof/names.json`](proof/names.json).
 
