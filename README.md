@@ -1,6 +1,6 @@
 <h1 align="center">HUSOTHY</h1>
 
-<p align="center">16 memes of 2026, merged into one.</p>
+<p align="center">16 of the biggest memes of 2026, merged into one.</p>
 
 <p align="center"><img src="assets/merge.gif" alt="16 memes merge in pairs until one is left: HUSOTHY" width="820"></p>
 
