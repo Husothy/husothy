@@ -4,7 +4,9 @@
 
 <p align="center"><img src="assets/merge.gif" alt="16 memes merge in pairs until one is left: HUSOTHY" width="820"></p>
 
-<p align="center"><a href="https://solscan.io/token/7UGD2GDTqdyQyiZaMHRGbE8EAyzP4cKxySw6h4zBe9uV">See it on Solana</a> &nbsp;·&nbsp; <a href="#every-round">Every round</a> &nbsp;·&nbsp; <a href="#check-it-yourself">Check it yourself</a></p>
+<p align="center"><b>Coin</b><br><code>4Bcc5yd6sQd2dUNXVucqRgRzPLqfjBc4W4smzqpzpump</code></p>
+
+<p align="center"><a href="https://husothy.github.io">Website</a> &nbsp;·&nbsp; <a href="https://pump.fun/coin/4Bcc5yd6sQd2dUNXVucqRgRzPLqfjBc4W4smzqpzpump">pump.fun</a> &nbsp;·&nbsp; <a href="https://solscan.io/token/7UGD2GDTqdyQyiZaMHRGbE8EAyzP4cKxySw6h4zBe9uV">See the image on Solana</a> &nbsp;·&nbsp; <a href="#every-round">Every round</a> &nbsp;·&nbsp; <a href="#check-it-yourself">Check it yourself</a></p>
 
 ## How it works
 
