@@ -1,0 +1,103 @@
+{
+ "project": "16 memes become one",
+ "salt": "981f64f2f9af928eb3809c27e947c9b02bdb76bf2fe0cb491fa8f05dfa2121e9",
+ "rule": "Take the confirmed signatures of the 16 transactions that created the original memes, in the order of this list, as base58 text joined with a single line feed. h = SHA-256 of that text. s = h[0] mod 16, e = h[1] mod 16. If e equals s, e = (e+1) mod 16. Name = start of meme s + end of meme e. Both count from 0.",
+ "memes": [
+  {
+   "n": 0,
+   "meme": "Punch the Monkey",
+   "start": "PUN",
+   "end": "ONKEY"
+  },
+  {
+   "n": 1,
+   "meme": "Jimothy the Raccoon",
+   "start": "JIM",
+   "end": "OTHY"
+  },
+  {
+   "n": 2,
+   "meme": "He Tryna Ignore It",
+   "start": "TRYN",
+   "end": "NORE"
+  },
+  {
+   "n": 3,
+   "meme": "Moo Virus",
+   "start": "MOOV",
+   "end": "VIRUS"
+  },
+  {
+   "n": 4,
+   "meme": "Black Cat Clapping",
+   "start": "CLAP",
+   "end": "CAT"
+  },
+  {
+   "n": 5,
+   "meme": "Cortisol Level",
+   "start": "CORT",
+   "end": "TISOL"
+  },
+  {
+   "n": 6,
+   "meme": "Scientists Reveal the Hi",
+   "start": "REV",
+   "end": "VEAL"
+  },
+  {
+   "n": 7,
+   "meme": "Hi, I Was Just Born",
+   "start": "BOR",
+   "end": "BORN"
+  },
+  {
+   "n": 8,
+   "meme": "Nihilist Penguin",
+   "start": "PEN",
+   "end": "GUIN"
+  },
+  {
+   "n": 9,
+   "meme": "It's Me, It's Verity",
+   "start": "VER",
+   "end": "ITY"
+  },
+  {
+   "n": 10,
+   "meme": "La Peace",
+   "start": "LAP",
+   "end": "PEACE"
+  },
+  {
+   "n": 11,
+   "meme": "Huss Huss Huss",
+   "start": "HUS",
+   "end": "HUSS"
+  },
+  {
+   "n": 12,
+   "meme": "Tung Tung Tung Sahur",
+   "start": "TUNG",
+   "end": "SAHUR"
+  },
+  {
+   "n": 13,
+   "meme": "AI Fruit Love Island",
+   "start": "LOV",
+   "end": "LAND"
+  },
+  {
+   "n": 14,
+   "meme": "Gucci Morty",
+   "start": "MORT",
+   "end": "ORTY"
+  },
+  {
+   "n": 15,
+   "meme": "Thragg and the Viltrumites",
+   "start": "THRAG",
+   "end": "RAGG"
+  }
+ ]
+}

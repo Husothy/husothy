@@ -1,0 +1,300 @@
+{
+  "name": "HUSOTHY",
+  "name_list_sha256": "9f93fd2b00b25624b2de04e5a505553fc1b7898dbbc9fc7f01953f66e714fe4d",
+  "name_list_transaction": "xZY4xeGrTFK9J1BeSWc3JyTUuRiViqNphzYRNZug4wz9hKLmVtHfsHyjDXis8bQ3ve9txW1cJxeXpydtM4ra87R",
+  "images": [
+    {
+      "n": 1,
+      "name": "Punch the Monkey",
+      "address": "Gupugny6fijqV3Lv7bna3BM8eiyJtGrxedHxNorUSpox",
+      "signature": "3NQhi4ku5p1aV1CtT2Du72c7ivUGyNjgqVzRpssEsZkP21P1Gyb51Baq3xqUobiV2bFiRwMRMac8faRsy5rPDGv8",
+      "sha256": "0a974ba8d760db206112900e3f391547a79310709295d585e0e7c9be4d24da0f"
+    },
+    {
+      "n": 2,
+      "name": "Jimothy the Raccoon",
+      "address": "H4QGyT5Av5cGb6FCprd6piaEvJhXZt6yEVehKKGvuNQq",
+      "signature": "3UnEHTttdT2vQTFu6prQE2NSWABAvc5KgZrW8zvaawjwuFcg1t9Lh8vMVvveZLDx4QYyLoZgPuHHtrD9VwNyiWBn",
+      "sha256": "d63dff84cfe9d3ee7d609a7ba984f31e584bda2eb95a8d772c06fdef3167891b"
+    },
+    {
+      "n": 3,
+      "name": "He Tryna Ignore It",
+      "address": "7ckaQczp88aKYnkg6HaGtZBf375wi9eX8maiSAwKJCdx",
+      "signature": "4RWtQodjyJYqScaSyYEyh7pEgaAzzjZeNmBoeE2HYjB4eSV8huRJK1nf1JZU3k4ZyiCZWEYgfZcukd5PVZxPENrz",
+      "sha256": "edcd8767cf816e4815bc638a3f626aa0ca483454823d5ab5404f951414d735ea"
+    },
+    {
+      "n": 4,
+      "name": "Moo Virus",
+      "address": "5ptW4hZKCV1rh13z4Wp8A65ZhpbGQXcBihN8bDNahrJn",
+      "signature": "4ibSA49LJ8Vmum7jYZsXm1Xmu9atek4CWo4QKh16VKuehcdjWAfVU9N3eVh8zaJJCtrrfDUDzMd2L1FjzPzCjhj7",
+      "sha256": "fbaf3b1393a443e50a05a28a703780cbc15ef0a66c2fea6aff39efac080303db"
+    },
+    {
+      "n": 5,
+      "name": "Black Cat Clapping",
+      "address": "HnKM3HgSKLx79Do9PNbssrcm5gUu7eXvwkfLMYBrdaa3",
+      "signature": "4rcbXfUE6Sjk4AwiUYRVAtQWXjV2GHVj2J5MwZQL31rqmvwX5kDCQ6vjM7MSgHdfiyUJfTx2UQ73evmfXuZMFQ2e",
+      "sha256": "156ac6bd2238a331ecaf57303a365cd785ee5f8425b193743e27d9a13cbce423"
+    },
+    {
+      "n": 6,
+      "name": "Cortisol Level",
+      "address": "BBjYHpnciNMeLmK3c53FexX4hiVzsypR2i6pD4R2pkVn",
+      "signature": "5Lg54yNCoKWFpkLKSw3CnzWPzWSbprieCjh7WZB7KacfMCpqMHBULzwPkHnfvMWKBixUSkFF4wTTDw2Ads3LJseD",
+      "sha256": "a3c3166888eb59b017054dc99ead3ef37b4d43ac60f60392b5217b92af0f5825"
+    },
+    {
+      "n": 7,
+      "name": "Scientists Reveal the Hi",
+      "address": "56CdtHTkewCdbnAhz7sLPeZpxoAz9nkdKuQvzgCw2gJa",
+      "signature": "Yp6sYrdoFXoQRZ7nakuuNYAfkQnExgiCd5ZKzXjbg84SsDDW3cNVjx1Tiu4LA4Hz4NkBV4SLGByeBF3FigBWkvp",
+      "sha256": "14f82b8b4a790517d699d35b50a9eb522dd9ffc75bdb168a44ead47209a0e081"
+    },
+    {
+      "n": 8,
+      "name": "Hi, I Was Just Born",
+      "address": "CmGkXuziBGr1rcFmGdHFUanJ5iGsb7NzofxfgPWACYXR",
+      "signature": "4CTiZ3N5CxTVVzdPujd5hWJHLdGM9aXzTSLTrUw3wYHNChKtZdGCgBndt2jWyXPJSLSkdKuRrebZAftFDsxvQ6CC",
+      "sha256": "02a48dc2a8dca2c629eeb3aa6de4506ed5ad1b67186ec76ccb47268e781c5677"
+    },
+    {
+      "n": 9,
+      "name": "Nihilist Penguin",
+      "address": "A7yaGpdv3FjkLYGUqvTJCrFxjBgphqCzdHxc6Fn27Uvo",
+      "signature": "3Q4TZHDiBuAWuksyyUtWFHA1VsyRtqhtScXSQSGenqd5WWBHMFbAFUnAaVhMim4mZLXHLT6oqnJ9TSH2L8fKpY6K",
+      "sha256": "65f9b2e9a642cbc3e44462713b1bce442e6d667e63af81992c232f07dd52294d"
+    },
+    {
+      "n": 10,
+      "name": "It's Me, It's Verity",
+      "address": "GfwiE2zuCAB5ozNtcX8vbKtVNw9HwCA9dMJ6QAr7YSuV",
+      "signature": "62cprbErKV6zvQ7brCBsiKya7PNc3n8fnfjFE4TFEV7W4ukMFSW7723ropmCSh9bZpRm3AGkbCTmYLUYzqDHnwsS",
+      "sha256": "f365717ac1dfe582303b380a07fb2d874e2c0c1ff319470bd5dbec82b40ecfd2"
+    },
+    {
+      "n": 11,
+      "name": "La Peace",
+      "address": "8vUhyQSo6V3gfNzXRwxgjrdxKLkKJWX9CJhz33hrBuhB",
+      "signature": "4aPErn7LNKjkSWfDPb7tKcc7gkDwcWsRVEhppcmzSeWBTyVQW5jgNdW2cDzLaHRtyctB663TmR1LKuE5jstVwpyt",
+      "sha256": "815ccf3c8b147a819f3efec3f36886bf5006aa0a1db6905a2cf3feac15c36ddc"
+    },
+    {
+      "n": 12,
+      "name": "Huss Huss Huss",
+      "address": "Gt5mESRi3d4mTQUEB8XhbohM72ymPkPHPShH7BqdsAP3",
+      "signature": "5TeTr1FPwHMu2oNuvjs58XbNXXTZ2iEwb79TXBNCy5e5en5wpe3b1ybpjP7xmEeGFeSTi83NZUTCMeSwYG3hUTF2",
+      "sha256": "2cd23de50fa3d3d75f0ab6103322ad796bdaeed1c80e4c36f21a1bed515fc0ec"
+    },
+    {
+      "n": 13,
+      "name": "Tung Tung Tung Sahur",
+      "address": "D854E8WY1yaJiLw5SFL3xh7k2rFUC8fhyFU7TkhTU2gq",
+      "signature": "5zqsEh4nuKNJzLFsY6AZW4mYgQ75n9bPmnTH2Y9XCQm3AEeSUPSVCy9aTheSyRt6vc8CtSwV6359msbVwCTMtAVt",
+      "sha256": "bca63b114d6cfb547dbc602ef4a3ea7b831e0984f43bd19ad06e79d1ad1c4624"
+    },
+    {
+      "n": 14,
+      "name": "AI Fruit Love Island",
+      "address": "sPGpgihhvLD6DKttwPEgatbxAu4nJiTpQBRz7aLdqFn",
+      "signature": "4Svg6VnEv7D48BUFRgGxy6DbnbgnYgtWHuc8VXo2zqui5D6ZPchshKKW2W2xigGphf2vxokPvDAdywr33RvU7eJw",
+      "sha256": "8bccd5e4de456e467a0294bb3d624e8edc44127314ffeb31b399b56f18370588"
+    },
+    {
+      "n": 15,
+      "name": "Gucci Morty",
+      "address": "4YsFsPZR2zLYyBuPhPTdkxHt49GsNoUgtdq8457Ef3k8",
+      "signature": "5NXHL31Xa455TJnaahWLtjfvWosciC3ve1YTdzdPWq7S97S8Stg2vHVTY7nBdzJN2n5evAy35877EvugcK3UA5cu",
+      "sha256": "9ac386c916d05d3238f7c6bb6f34fefd2cf8e6afeb380fd5a5470f37c0194e60"
+    },
+    {
+      "n": 16,
+      "name": "Thragg and the Viltrumites",
+      "address": "Gk9vMjyLRdGSgcuwoUUXL5DnVcUNd36zRc58NPERN8GB",
+      "signature": "4aGDkZjRjaJFXTFvGkiBMLykMmwC3hiEhzHBbJVz7r2yPxLDFdxyNwSUSLMpYLarUNn4hrBNAyiHY6nqtBz8uzyV",
+      "sha256": "6649c872217767f8d39b99f22eed576b9823467203dc9d7f34b2bc5d14072a29"
+    },
+    {
+      "n": 17,
+      "name": "Round 1, image 1",
+      "address": "BreMhgJA7pFb3HcHPvHgzsyniKQTotqyFeG8AuxcSFWx",
+      "signature": "ehxewi1CDtaHQXYtNzMTJVBx9qfRWvRxAVEoc5EGoUgQWp1XUNnBeyEqDw4J2pW7EnjJC6S1CeAs9uMPH4ZthjK",
+      "sha256": "d026ec303fcb4a4eb1157a252170e752a95ff9427725f6ad3bfcbc835cd126ef",
+      "file": "images/round1-1.png",
+      "parents": [
+        "Gupugny6fijqV3Lv7bna3BM8eiyJtGrxedHxNorUSpox",
+        "H4QGyT5Av5cGb6FCprd6piaEvJhXZt6yEVehKKGvuNQq"
+      ]
+    },
+    {
+      "n": 18,
+      "name": "Round 1, image 2",
+      "address": "3v7cXfMesetLsXsXR1RpJdwVu8gHkNEPJtc4f8fT8xr2",
+      "signature": "5RoXpSawEsAjQXUW2K2ZUh51kPwRwqPrX246whUuLjUTuUXVNSM3uHD1hCFGnuMjcreuZURmoXfu6KdMQ2W8xzch",
+      "sha256": "61c427790615bc575fe59beeef53652b1a7a0e92514ccd2926ba079c7e95ab46",
+      "file": "images/round1-2.png",
+      "parents": [
+        "7ckaQczp88aKYnkg6HaGtZBf375wi9eX8maiSAwKJCdx",
+        "5ptW4hZKCV1rh13z4Wp8A65ZhpbGQXcBihN8bDNahrJn"
+      ]
+    },
+    {
+      "n": 19,
+      "name": "Round 1, image 3",
+      "address": "8jQAtmi2oUWT4mmGJrTrXdpnWMrvBdwcogcPveb4ybSQ",
+      "signature": "4abwCFQvwqPMrQ8PHDTPHLJ3GpaHMSf1fa2dMWPwHabhSjfEyf6tm2J16CEURNCG2H44ub6VqBqoeaqpfs1VeooV",
+      "sha256": "9dd87f75175408747f99c5935168d4d10bea881ab586f7970a4b72318a3359bb",
+      "file": "images/round1-3.png",
+      "parents": [
+        "HnKM3HgSKLx79Do9PNbssrcm5gUu7eXvwkfLMYBrdaa3",
+        "BBjYHpnciNMeLmK3c53FexX4hiVzsypR2i6pD4R2pkVn"
+      ]
+    },
+    {
+      "n": 20,
+      "name": "Round 1, image 4",
+      "address": "2hxHUhXsY7cDMNXU1QRXQcEdrVc3vi7PGjFhB85UoSTi",
+      "signature": "w8xHpirXUF9X3C4XVd3Sn1NHfUKjE641F7mVKF2eJPSbJ7u87Dts2pNJ1G9aD245wWd4WHTjywfkMmC31174fya",
+      "sha256": "05dca7286fa01bdeec345aecc7650328e2f76f9a2286487b98a5a760e972f919",
+      "file": "images/round1-4.png",
+      "parents": [
+        "56CdtHTkewCdbnAhz7sLPeZpxoAz9nkdKuQvzgCw2gJa",
+        "CmGkXuziBGr1rcFmGdHFUanJ5iGsb7NzofxfgPWACYXR"
+      ]
+    },
+    {
+      "n": 21,
+      "name": "Round 1, image 5",
+      "address": "G9Nk3zHj41JdQC6ug4cauXZxj3pJfjFaWzjPKEuMDSaX",
+      "signature": "39EYQeAqykz9JURfJyWn4hgkqE3CZmvCBKBaUXWgQa4EB6sLQDYR2Ab6gqRFAY6o3CdRaKMQEoAtPXZQ5kxMzqgf",
+      "sha256": "7f5400521d79684689bb1ac421b5ec65338b2b0c077c26f629e752f62aa5c1b8",
+      "file": "images/round1-5.png",
+      "parents": [
+        "A7yaGpdv3FjkLYGUqvTJCrFxjBgphqCzdHxc6Fn27Uvo",
+        "GfwiE2zuCAB5ozNtcX8vbKtVNw9HwCA9dMJ6QAr7YSuV"
+      ]
+    },
+    {
+      "n": 22,
+      "name": "Round 1, image 6",
+      "address": "8NMvnoHMz1qZ7pfqpTjdaf2NyJpWKRqCx2voQQRs1AoS",
+      "signature": "2n4GM4CLi4Q3N2vFsNse73bGg9mCLy969g3vTrJwNBycKo4rmoDyTxSoP5kpWtkMJ2CLvQGDXWZ8ATyD6YG41ubr",
+      "sha256": "5193f19043811bbb30bea954bc1176e9f3e41e001fb6aedb2952a3a9b1561917",
+      "file": "images/round1-6.png",
+      "parents": [
+        "8vUhyQSo6V3gfNzXRwxgjrdxKLkKJWX9CJhz33hrBuhB",
+        "Gt5mESRi3d4mTQUEB8XhbohM72ymPkPHPShH7BqdsAP3"
+      ]
+    },
+    {
+      "n": 23,
+      "name": "Round 1, image 7",
+      "address": "8MC581szXgJks9PPtzrwTs5XFQvsgA7yJWnej6byPxtD",
+      "signature": "FKv6g3apuE9H9SAFmPskvgJbz1oZaemZnAWeGXF4dqyZwWb3Mom26rUsaNnrfujsU13EYpfrMTo5AdDskAEqyR3",
+      "sha256": "15e9cd2e4d68445c09270d33ea5fd91618869fdfeff1c0e72187eae0e2339c16",
+      "file": "images/round1-7.png",
+      "parents": [
+        "D854E8WY1yaJiLw5SFL3xh7k2rFUC8fhyFU7TkhTU2gq",
+        "sPGpgihhvLD6DKttwPEgatbxAu4nJiTpQBRz7aLdqFn"
+      ]
+    },
+    {
+      "n": 24,
+      "name": "Round 1, image 8",
+      "address": "EpUo2Jn9Sxq945QoXnrUPPCcnkwp4baZy73dVaq38Afv",
+      "signature": "9kBs3nBe2PGsraBq8HT6Mj7TC4etXdGuBwGTUaFjpRz6sDrYAoTPfjwY1exoNCwngBbDgUjU62nGzzNeHtvkLNm",
+      "sha256": "8c33c644822398fc19530bf19b7b45985d8ffc50f7b75ca66c78abb9e4499b5e",
+      "file": "images/round1-8.png",
+      "parents": [
+        "4YsFsPZR2zLYyBuPhPTdkxHt49GsNoUgtdq8457Ef3k8",
+        "Gk9vMjyLRdGSgcuwoUUXL5DnVcUNd36zRc58NPERN8GB"
+      ]
+    },
+    {
+      "n": 25,
+      "name": "Round 2, image 1",
+      "address": "4c4BF45Hivud3FHoVLhojvaX1LLjQ6pmow1wFXzqHY7i",
+      "signature": "4k4d6KYgmdyLKvURUUSqLSUQYpXwSHUFw96WSg62GMs9JfncU9rUw318apz8NnGEh5AgV5j8xbP5V2FBPdwr51os",
+      "sha256": "f11248f909f329c7df3c33c0e98c49787f6c754622d39faabaa77897f0741093",
+      "file": "images/round2-1.png",
+      "parents": [
+        "BreMhgJA7pFb3HcHPvHgzsyniKQTotqyFeG8AuxcSFWx",
+        "3v7cXfMesetLsXsXR1RpJdwVu8gHkNEPJtc4f8fT8xr2"
+      ]
+    },
+    {
+      "n": 26,
+      "name": "Round 2, image 2",
+      "address": "5YbFL3GBXg8rcYDVQmoqorzrP8TKke2rd8zSh4sk7uLY",
+      "signature": "QQT9zEpVTVY7czAtF9WmAQZgZBABKKHHJ8Tx5GKZuAeGB2J1a8fJYSxDHprfNvpwwVNkxxAHbDn3vNHVqRa2rgU",
+      "sha256": "77fb58479d69540352fe4e3efe7940884cf3bff5e40fbbb3efb359ed0d359f2e",
+      "file": "images/round2-2.png",
+      "parents": [
+        "8jQAtmi2oUWT4mmGJrTrXdpnWMrvBdwcogcPveb4ybSQ",
+        "2hxHUhXsY7cDMNXU1QRXQcEdrVc3vi7PGjFhB85UoSTi"
+      ]
+    },
+    {
+      "n": 27,
+      "name": "Round 2, image 3",
+      "address": "H38KNmeM8FXjgWpE37DKA39Tk2GZERXsAgVuvi8B244h",
+      "signature": "rnvtMDH3umHuRasKKSo4VYs9nKeRzgj7FLcKFfAkMnK8RrF2WypX4uEuwPjf69kFZ6VkzVfHLY8gz9ugkGZW9Mw",
+      "sha256": "b6ebd845b25d375e3b5705afdb2c0229b8a76a303aead224ad80649da9a5cada",
+      "file": "images/round2-3.png",
+      "parents": [
+        "G9Nk3zHj41JdQC6ug4cauXZxj3pJfjFaWzjPKEuMDSaX",
+        "8NMvnoHMz1qZ7pfqpTjdaf2NyJpWKRqCx2voQQRs1AoS"
+      ]
+    },
+    {
+      "n": 28,
+      "name": "Round 2, image 4",
+      "address": "BM3jQt8V7j1FLHGski5GFMCVqQ81pVbQLftymCudxvYe",
+      "signature": "656o4BiZZ8KKfq3B54cEB9a1JKzss5ciW5658nRKK6cQ8Z9yyBCfGnmV1CyY9kAVGu1art9xRHCLdwcQZAB6Tec3",
+      "sha256": "deafc4b0d3a166edb78a7bb5f912cfc3c752a0891764a338b8795ff5e13d402a",
+      "file": "images/round2-4.png",
+      "parents": [
+        "8MC581szXgJks9PPtzrwTs5XFQvsgA7yJWnej6byPxtD",
+        "EpUo2Jn9Sxq945QoXnrUPPCcnkwp4baZy73dVaq38Afv"
+      ]
+    },
+    {
+      "n": 29,
+      "name": "Round 3, image 1",
+      "address": "8H72tqcqc54nWqGzAuAZCFAiKSN1oH46Aqg7JgZdisVn",
+      "signature": "3Cx2uL7QKEijWx7HX7g5st3LBN6xvAH4JFsPb6BUfz3thW22VGjmvLykUaYraEisAzjgNzzJkiPwv3uuw9Ju1JpY",
+      "sha256": "eea1c436cb906e090991fdc47d24f0388c3dc3c502c5cf6c71d4222c2e0c5c5d",
+      "file": "images/round3-1.png",
+      "parents": [
+        "4c4BF45Hivud3FHoVLhojvaX1LLjQ6pmow1wFXzqHY7i",
+        "5YbFL3GBXg8rcYDVQmoqorzrP8TKke2rd8zSh4sk7uLY"
+      ]
+    },
+    {
+      "n": 30,
+      "name": "Round 3, image 2",
+      "address": "CrHJaBrv4BQDbBDL99i1nDVohmY22JZvovcdKuJ7qLsZ",
+      "signature": "22f5abF2xt3DFWXmCRSnkAcBYWDVqtokseeZ3zx8cczwrvXX6NHNFrJyrUPKrWXwjYq68anJk1pwYKQkZM1pykFV",
+      "sha256": "8b029e56d5e730806c04b2b57383b9eaa655f29f400bf73db86763f6bc698b3d",
+      "file": "images/round3-2.png",
+      "parents": [
+        "H38KNmeM8FXjgWpE37DKA39Tk2GZERXsAgVuvi8B244h",
+        "BM3jQt8V7j1FLHGski5GFMCVqQ81pVbQLftymCudxvYe"
+      ]
+    },
+    {
+      "n": 31,
+      "name": "HUSOTHY",
+      "address": "7UGD2GDTqdyQyiZaMHRGbE8EAyzP4cKxySw6h4zBe9uV",
+      "signature": "3d1CrsiWRBPmxSHd95oDWbK1Hdf3kFr7NctaNHVUVuA1TbvFZ3CV5V4HwBDRWHBN3TfR7DRMLNjnsn9TyKnnGrnk",
+      "sha256": "8dc1fb18978279fe61d9eb8eeb123febded1bb2d0a4789f6234e5b12c2f8fc8c",
+      "file": "images/husothy.png",
+      "parents": [
+        "8H72tqcqc54nWqGzAuAZCFAiKSN1oH46Aqg7JgZdisVn",
+        "CrHJaBrv4BQDbBDL99i1nDVohmY22JZvovcdKuJ7qLsZ"
+      ],
+      "sha256_large": "d69931aa67963477b0d94b5610c931a1f0e4d239cf3cb6cf8dc5799e64c7ce8d"
+    }
+  ]
+}
